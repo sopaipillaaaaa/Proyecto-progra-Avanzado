@@ -33,8 +33,7 @@ python benchmark.py
 ```
 
 ## Resultados esperados
-
-El caso base satisface 90 MW de demanda con G1 = 70 MW y G2 = 20 MW, costo de 1100 $/h y residuo matricial menor que 1e-9 p.u. Las pruebas también verifican demandas de 0, 110 y 120 MW, mínimos técnicos positivos (580 $/h con Greedy y 550 $/h con búsqueda local) y excepciones ante configuraciones inválidas. El benchmark comprueba la equivalencia de las matrices; los tiempos dependen del equipo.
+El caso base satisface 90 MW de demanda con G1 = 70 MW y G2 = 20 MW, costo de 1100 \$/h y residuo matricial menor que 1e-9 p.u. Las pruebas también verifican demandas de 0, 110 y 120 MW, mínimos técnicos positivos (580 \$/h con Greedy y 550 \$/h con búsqueda local) y excepciones ante configuraciones inválidas. El benchmark comprueba la equivalencia de las matrices; los tiempos dependen del equipo.
 
 Los gráficos se guardan en las carpetas de salida que genera el programa. No se incluyen en el repositorio.
 
